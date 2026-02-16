@@ -1,0 +1,50 @@
+imageDataGen: https://www.tensorflow.org/api_docs/python/tf/keras/preprocessing/image/ImageDataGenerator
+https://akshaikp1.medium.com/image-preprocessing-in-tensorflow-f1d97bad9db9
+
+
+dataset: https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia?resource=download
+
+
+https://medium.com/@esrasoylu/creating-a-cnn-model-for-image-classification-with-tensorflow-49b84be8c12a
+- input layer: layer to send data to NN
+- Hidden layer: learning process layer, info recieved and processed
+- Output layer: desired info learned by NN based on input data and comparison of the learned value is made, and once operations are completed, the result of this process appears in the output layer
+
+- Convolution layer: where features are detected, filtering operations are performed on this layer
+- Pooling layer: reduces size of image without losing its features
+- flattening layer: performs the process of resizing the incoming data and preparing the data for the NN. Matrix is converted into a vector
+
+- Fully-connected layer: where the artificial NN model is created
+
+- Conv2D layer to allow extraction of features from images
+- MaxPooling2D layer of size 2x2 is applied, reducing the size of the image by taking the maximum pixel value from each 2x2 pixel block and help preserve important features
+
+- Flatten layer converts all feature maps into a one-dimensional vector to allow CNN to transition to dense layers
+
+
+https://www.tensorflow.org/tutorials/images/cnn
+
+https://www.tensorflow.org/api_docs/python/tf/keras/callbacks/EarlyStopping
+- EarlyStopping: to stop training when the model stops improving
+
+https://stackoverflow.com/questions/36139980/prevention-of-overfitting-in-convolutional-layers-of-a-cnn
+
+
+https://keras.io/api/applications/
+pre-trained applications for base model to transfer learning on top of my own created model
+
+https://medium.com/@vishal025/transfer-learning-in-convolution-neural-network-b69504f1d052
+To learn how to transfer learning
+https://www.youtube.com/watch?v=4uiBjyaAH1c
+https://www.youtube.com/watch?v=CLHk6DniYg0&t=1734s
+
+https://www.tensorflow.org/api_docs/python/tf/keras/regularizers/L1L2?_gl=1*y8wf75*_up*MQ..*_ga*MTY5NzcxODkwOS4xNzcxMTY2MjU5*_ga_W0YLR4190T*czE3NzExNjYyNTgkbzEkZzAkdDE3NzExNjYyNTgkajYwJGwwJGgw
+L1,L2 regularizers
+
+https://www.geeksforgeeks.org/deep-learning/how-to-handle-class-imbalance-in-tensorflow/
+to fix imbalance and calculate weights with sklearn
+
+
+
+https://keras.io/examples/vision/grad_cam/
+for keras grad cam documentation/tutorial
